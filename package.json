@@ -1,0 +1,50 @@
+{
+  "name": "cssenv",
+  "version": "0.0.0",
+  "description": "Typed, reactive browser environment values for JavaScript/TypeScript",
+  "keywords": [
+    "matchmedia",
+    "media-query",
+    "prefers-reduced-motion",
+    "prefers-color-scheme",
+    "viewport",
+    "reactive",
+    "typescript",
+    "ssr",
+    "browser-environment"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bbeetlesam/cssenv"
+  },
+  "homepage": "https://github.com/bbeetlesam/cssenv#readme",
+  "bugs": {
+    "url": "https://github.com/bbeetlesam/cssenv/issues"
+  },
+  "license": "MIT",
+  "author": "bbeetlesam <bbeetlesamiam@gmail.com> (https://github.com/bbeetlesam)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm run build"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
